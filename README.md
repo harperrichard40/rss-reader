@@ -11,11 +11,23 @@ reference implementation for quick experiments and daily scripting.
 - portable
 
 
+## Project structure
+```
+.
+├── .gitignore
+├── LICENSE
+├── README.md
+├── go.mod
+├── main.go
+└── utils.go
+```
+
 ## Usage
 
 ```bash
-bash install.sh
+go run main.go
 ```
+
 
 ## TODO
 
